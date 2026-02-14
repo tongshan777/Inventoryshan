@@ -1,0 +1,1 @@
+C:\Users\tongs\source\repos\InventoryManagementWeb\inventorymanagement.client\obj\Debug\inventorymanagement.client.esproj.CoreCompileInputs.cache
